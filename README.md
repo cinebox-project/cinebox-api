@@ -11,7 +11,8 @@
 
 <br>
 
-> This repository contains **only the API**. The web version of CineBox lives in the main repository: [cinebox-film-catalog](https://github.com/leticialencar/cinebox-film-catalog).
+> This repository contains **only the API**. The web version of CineBox lives in the main repository: <br>
+> [cinebox-film-catalog](https://github.com/leticialencar/cinebox-film-catalog).
 
 <br>
 
